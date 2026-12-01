@@ -8,9 +8,9 @@ A **React + TypeScript** web application for managing a 5×5 grid warehouse, shu
 
 - **UI Repository**: `https://github.com/tmotagam/wms-ui`
 - **API Repository**: `https://github.com/tmotagam/wms-api` (see API `README.md` for backend setup)
-- **Hosted UI**: `<https://your-ui-url>`
-- **Hosted API**: `<https://your-api-url>`
-- **Hosted Login**: `<https://your-ui-url/login>`
+- **Hosted UI**: `<https://wms-ui-lake.vercel.app>`
+- **Hosted API**: `https://warehouse-api-yhsw.onrender.com`
+- **Hosted Login**: `<https://wms-ui-lake.vercel.app/login>`
 - **Design Document**: [DESIGN.md](./DESIGN.md)
 - **AI Usage Log**: [AI_USAGE.md](./AI_USAGE.md)
 
